@@ -1,0 +1,20 @@
+commit 8b46a4481b561423f4179e69345e73a23740ee92
+Author: mohamedhoussinimohamed-droid <mohamed.houssinimohamed@student.nmt.edu>
+Date:   Wed Dec 3 21:01:57 2025 -0700
+
+    Remove nested cookbook submodule
+
+commit 1277c1f0f878d3577efb280de2ae2d972ccfae96
+Merge: ac4b0b8 b360234
+Author: mohamedhoussinimohamed-droid <mohamed.houssinimohamed@student.nmt.edu>
+Date:   Wed Dec 3 21:00:09 2025 -0700
+
+    Merge pull request #1 from mohamedhoussinimohamed-droid/mohamed
+    
+    Add Mohamed's burger recipe
+
+commit ac4b0b81f84ea5ab99769532669e91d0eddb411b
+Author: mohamedhoussinimohamed-droid <mohamed.houssinimohamed@student.nmt.edu>
+Date:   Wed Dec 3 20:20:37 2025 -0700
+
+    Initial commit
